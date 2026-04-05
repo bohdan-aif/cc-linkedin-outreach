@@ -1,0 +1,4 @@
+httpx
+anthropic
+apify-client
+python-dotenv
